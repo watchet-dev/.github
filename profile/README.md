@@ -10,11 +10,3 @@ Add a Linux agent to collect host and container metrics or back up databases.
 [watchet.dev](https://watchet.dev/)
 
 Watchet is in development. Cron monitoring is on the [roadmap](https://github.com/watchet-dev/watchet/blob/main/docs/roadmap.md).
-
-## Getting started
-
-- [Check uptime and TLS certificates](https://github.com/watchet-dev/watchet/blob/main/docs/sites.md)
-- [Monitor Linux hosts and Docker containers](https://github.com/watchet-dev/watchet/blob/main/docs/servers.md)
-- [Report application errors with a Sentry SDK](https://github.com/watchet-dev/watchet/blob/main/docs/errors.md)
-- [Schedule database backups and restore data](https://github.com/watchet-dev/watchet/blob/main/docs/backups.md)
-- [Set up alerts](https://github.com/watchet-dev/watchet/blob/main/docs/alerting.md)
