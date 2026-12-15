@@ -1,3 +1,5 @@
+**English** | [Русский](https://github.com/watchet-dev/.github/blob/main/profile/README.ru.md)
+
 [![Watchet. Monitor everything you run. In 40 MB.](https://raw.githubusercontent.com/watchet-dev/.github/main/profile/banner.png)](https://watchet.dev/)
 
 **Self-hosted monitoring for sites, servers and applications.**
